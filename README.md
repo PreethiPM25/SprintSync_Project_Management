@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # SprintSync - Team Project Management Web App 🚀
 
 A modern, collaborative project management system built with React, TypeScript, and Vite. Perfect for teams of all sizes to manage projects, track tasks, and collaborate in real-time.
@@ -347,3 +348,7 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 **Ready to boost your team's productivity?** Start using SprintSync today! 🚀
 
 Made with React, TypeScript, and Vite.
+=======
+# SprintSync_Project_Management
+WizTech Automation Solutions Internship Frontend Project
+>>>>>>> 3a8ffe45892740531d08e03960d4af62acfa67f8
